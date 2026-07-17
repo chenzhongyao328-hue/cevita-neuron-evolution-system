@@ -117,9 +117,15 @@ python Cevita_Wisdom_Tree/self_check.py
 
 ## 下载
 
-经过校验的 Windows、macOS/Linux 和完整智慧树压缩包发布在本仓库的 GitHub Releases。每个文件都提供 SHA-256，可在安装前核验完整性。
+| 使用场景 | 下载 | 说明 |
+|---|---|---|
+| Windows / 跨平台测试版 | [下载 ZIP](downloads/Cevita_tester_0.3.25-cross-platform-release.20260716_20260717.zip) | 包含 Cevita Core、Codex Plugin、6 个 Skills、安装器和测试工具，适合 Windows 用户及跨平台测试。 |
+| macOS / Linux | [下载 TAR.GZ](downloads/Cevita_macOS_Linux_0.3.25_20260717.tar.gz) | 使用 Unix 目录与权限结构打包，包含 shell 安装入口。 |
+| 十大神经元完整智慧树 | [下载 ZIP](downloads/Cevita_Wisdom_Tree_10Neurons_v0.5.0_20260717_GitHub-r1.zip) | 包含智慧树源代码、可视化、10 个神经元模型、质量门、验收脚本与脱敏种子。 |
+| 完整性校验 | [SHA-256](downloads/SHA256SUMS_20260717.txt) | 安装前核对下载文件是否完整、是否被意外改动。 |
+
+三个软件包及校验文件也会列入 GitHub Release。详细的选择、安装与验证方法见 [下载中心](downloads/README.md)。
 
 ## 许可证
 
 本公开仓库采用 [Apache License 2.0](LICENSE)。许可证只覆盖本仓库中明确发布的代码与材料，不授予第三方商标或用户私人数据的权利。
-

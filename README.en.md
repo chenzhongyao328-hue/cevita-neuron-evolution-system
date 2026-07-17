@@ -92,9 +92,15 @@ python Cevita_Wisdom_Tree/self_check.py
 
 ## Downloads
 
-Verified Windows, macOS/Linux, and full Wisdom Tree packages are published in GitHub Releases with SHA-256 checksums.
+| Use case | Download | What it contains |
+|---|---|---|
+| Windows / cross-platform tester build | [Download ZIP](downloads/Cevita_tester_0.3.25-cross-platform-release.20260716_20260717.zip) | Cevita Core, the Codex Plugin, six Skills, installers, and test tools. |
+| macOS / Linux | [Download TAR.GZ](downloads/Cevita_macOS_Linux_0.3.25_20260717.tar.gz) | Unix-oriented package layout with a shell installer. |
+| Full ten-neuron Wisdom Tree | [Download ZIP](downloads/Cevita_Wisdom_Tree_10Neurons_v0.5.0_20260717_GitHub-r1.zip) | Wisdom Tree source, visualization, ten neuron models, quality gates, acceptance tests, and sanitized seed data. |
+| Integrity verification | [SHA-256](downloads/SHA256SUMS_20260717.txt) | Verify that the downloaded package is complete and unchanged before installation. |
+
+The three packages and checksum file are also listed in the GitHub Release. See the [download center](downloads/README.md) for package selection, installation, and verification guidance.
 
 ## License
 
 This public repository is licensed under the [Apache License 2.0](LICENSE). The license covers only the code and materials explicitly published here; it does not grant rights to third-party trademarks or private user data.
-
