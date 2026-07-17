@@ -1,0 +1,326 @@
+{
+  "name": "mini_model_rules",
+  "source_path": "D:\\Cevita\\runtime\\index\\mini_model_rules.json",
+  "bytes": 11557,
+  "sha256": "04928B1E725E64A3C85839014190BEDB91C2E517535C4CA91857B24F7CB4809F",
+  "last_modified": "2026-07-16 00:34:31",
+  "redaction": "Content is summarized for tester delivery. Private text values are not copied into this release snapshot.",
+  "json_counts": {
+    "dicts": 17,
+    "lists": 45,
+    "strings": 359,
+    "numbers": 28,
+    "booleans": 0,
+    "nulls": 0
+  },
+  "json_shape": {
+    "type": "object",
+    "keys": [
+      "quality_contract",
+      "rules",
+      "task_classifier_keywords",
+      "updated_at",
+      "version"
+    ],
+    "children": {
+      "version": {
+        "type": "str"
+      },
+      "updated_at": {
+        "type": "str"
+      },
+      "rules": {
+        "type": "array",
+        "length": 14,
+        "sample_shape": [
+          {
+            "type": "object",
+            "keys": [
+              "capability",
+              "confidence",
+              "evidence_count",
+              "evidence_ids",
+              "keywords",
+              "rule"
+            ],
+            "children": {
+              "capability": {
+                "type": "str"
+              },
+              "rule": {
+                "type": "str"
+              },
+              "evidence_count": {
+                "type": "int"
+              },
+              "confidence": {
+                "type": "float"
+              },
+              "keywords": {
+                "type": "array",
+                "length": 12
+              },
+              "evidence_ids": {
+                "type": "array",
+                "length": 5
+              }
+            }
+          },
+          {
+            "type": "object",
+            "keys": [
+              "capability",
+              "confidence",
+              "evidence_count",
+              "evidence_ids",
+              "keywords",
+              "rule"
+            ],
+            "children": {
+              "capability": {
+                "type": "str"
+              },
+              "rule": {
+                "type": "str"
+              },
+              "evidence_count": {
+                "type": "int"
+              },
+              "confidence": {
+                "type": "float"
+              },
+              "keywords": {
+                "type": "array",
+                "length": 12
+              },
+              "evidence_ids": {
+                "type": "array",
+                "length": 5
+              }
+            }
+          },
+          {
+            "type": "object",
+            "keys": [
+              "capability",
+              "confidence",
+              "evidence_count",
+              "evidence_ids",
+              "keywords",
+              "rule"
+            ],
+            "children": {
+              "capability": {
+                "type": "str"
+              },
+              "rule": {
+                "type": "str"
+              },
+              "evidence_count": {
+                "type": "int"
+              },
+              "confidence": {
+                "type": "float"
+              },
+              "keywords": {
+                "type": "array",
+                "length": 12
+              },
+              "evidence_ids": {
+                "type": "array",
+                "length": 5
+              }
+            }
+          }
+        ]
+      },
+      "quality_contract": {
+        "type": "object",
+        "keys": [
+          "before_delivery",
+          "before_task",
+          "privacy_default"
+        ],
+        "children": {
+          "before_task": {
+            "type": "array",
+            "length": 3,
+            "sample_shape": [
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              }
+            ]
+          },
+          "before_delivery": {
+            "type": "array",
+            "length": 5,
+            "sample_shape": [
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              }
+            ]
+          },
+          "privacy_default": {
+            "type": "str"
+          }
+        }
+      },
+      "task_classifier_keywords": {
+        "type": "object",
+        "keys": [
+          "agent_compat",
+          "auto_update",
+          "brand_vi",
+          "cleanup",
+          "commercial_activation",
+          "correction_loop",
+          "file_style",
+          "installer",
+          "layout_aesthetic",
+          "local_compute",
+          "memory",
+          "permission",
+          "quality_gate",
+          "table_layout"
+        ],
+        "children": {
+          "memory": {
+            "type": "array",
+            "length": 6,
+            "sample_shape": [
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              }
+            ]
+          },
+          "correction_loop": {
+            "type": "array",
+            "length": 7,
+            "sample_shape": [
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              }
+            ]
+          },
+          "quality_gate": {
+            "type": "array",
+            "length": 8,
+            "sample_shape": [
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              }
+            ]
+          },
+          "layout_aesthetic": {
+            "type": "array",
+            "length": 8,
+            "sample_shape": [
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              }
+            ]
+          },
+          "file_style": {
+            "type": "array",
+            "length": 9,
+            "sample_shape": [
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              }
+            ]
+          },
+          "brand_vi": {
+            "type": "array",
+            "length": 10,
+            "sample_shape": [
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              }
+            ]
+          },
+          "table_layout": {
+            "type": "array",
+            "length": 9,
+            "sample_shape": [
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              }
+            ]
+          },
+          "permission": {
+            "type": "array",
+            "length": 8,
+            "sample_shape": [
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              },
+              {
+                "type": "str"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "safe_metrics": {
+    "version": "0.3.25-cross-platform-release"
+  }
+}

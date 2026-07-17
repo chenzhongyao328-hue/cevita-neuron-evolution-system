@@ -1,0 +1,387 @@
+{
+  "name": "memory_tree",
+  "source_path": "D:\\Cevita\\runtime\\index\\memory_tree.json",
+  "bytes": 65600,
+  "sha256": "157CFEB627B8D5CEA7AEA6DA48C07CA3554922F9B9E81EDDDB2FE104C2F602CB",
+  "last_modified": "2026-07-16 00:34:30",
+  "redaction": "Content is summarized for tester delivery. Private text values are not copied into this release snapshot.",
+  "json_counts": {
+    "dicts": 158,
+    "lists": 10,
+    "strings": 835,
+    "numbers": 148,
+    "booleans": 37,
+    "nulls": 1
+  },
+  "json_shape": {
+    "type": "object",
+    "keys": [
+      "branches",
+      "counts",
+      "generated_at",
+      "growth",
+      "leaves",
+      "model",
+      "ok",
+      "privacy",
+      "product",
+      "roots",
+      "soil",
+      "trunks"
+    ],
+    "children": {
+      "ok": {
+        "type": "bool"
+      },
+      "product": {
+        "type": "str"
+      },
+      "generated_at": {
+        "type": "str"
+      },
+      "model": {
+        "type": "str"
+      },
+      "privacy": {
+        "type": "object",
+        "keys": [
+          "allowed_exports",
+          "blocked_categories",
+          "codex_follow_consent",
+          "consent",
+          "default_capture",
+          "local_compute",
+          "local_only",
+          "ok",
+          "policy_file",
+          "resident_enabled",
+          "safety_boundary"
+        ],
+        "children": {
+          "ok": {
+            "type": "bool"
+          },
+          "policy_file": {
+            "type": "str"
+          },
+          "resident_enabled": {
+            "type": "bool"
+          },
+          "codex_follow_consent": {
+            "type": "bool"
+          },
+          "local_only": {
+            "type": "bool"
+          },
+          "consent": {
+            "type": "object",
+            "keys": [
+              "codex_follow_learning",
+              "idle_gpu_learning"
+            ],
+            "children": {
+              "codex_follow_learning": {
+                "type": "object",
+                "keys": [
+                  "allowed",
+                  "answered_at",
+                  "asked_at",
+                  "scope"
+                ]
+              },
+              "idle_gpu_learning": {
+                "type": "object",
+                "keys": [
+                  "allowed",
+                  "answered_at",
+                  "asked_at",
+                  "scope"
+                ]
+              }
+            }
+          },
+          "default_capture": {
+            "type": "object",
+            "keys": [
+              "browser_content",
+              "chat_content",
+              "codex_task_metadata",
+              "email_body",
+              "file_content",
+              "file_metadata_only",
+              "heartbeat",
+              "memory_tree_snapshot",
+              "network_upload",
+              "passwords_or_payment_data",
+              "project_path_metadata",
+              "quality_gate_reports",
+              "screen_capture",
+              "wechat_content"
+            ],
+            "children": {
+              "heartbeat": {
+                "type": "bool"
+              },
+              "project_path_metadata": {
+                "type": "bool"
+              },
+              "file_metadata_only": {
+                "type": "bool"
+              },
+              "codex_task_metadata": {
+                "type": "bool"
+              },
+              "quality_gate_reports": {
+                "type": "bool"
+              },
+              "memory_tree_snapshot": {
+                "type": "bool"
+              },
+              "file_content": {
+                "type": "bool"
+              },
+              "screen_capture": {
+                "type": "bool"
+              }
+            }
+          },
+          "local_compute": {
+            "type": "object",
+            "keys": [
+              "cpu_indexing",
+              "cpu_resident_always",
+              "gpu_backend_active",
+              "gpu_detected_only",
+              "gpu_idle_learning_allowed",
+              "gpu_indexing_when_available",
+              "idle_learning_enabled",
+              "idle_policy",
+              "mode",
+              "token_free_local_growth",
+              "truth_boundary"
+            ],
+            "children": {
+              "token_free_local_growth": {
+                "type": "bool"
+              },
+              "cpu_resident_always": {
+                "type": "bool"
+              },
+              "cpu_indexing": {
+                "type": "bool"
+              },
+              "idle_learning_enabled": {
+                "type": "bool"
+              },
+              "gpu_idle_learning_allowed": {
+                "type": "bool"
+              },
+              "gpu_detected_only": {
+                "type": "bool"
+              },
+              "gpu_backend_active": {
+                "type": "bool"
+              },
+              "gpu_indexing_when_available": {
+                "type": "bool"
+              }
+            }
+          }
+        }
+      },
+      "soil": {
+        "type": "object",
+        "keys": [
+          "content_default",
+          "label",
+          "local_only",
+          "network_upload"
+        ],
+        "children": {
+          "label": {
+            "type": "str"
+          },
+          "local_only": {
+            "type": "bool"
+          },
+          "network_upload": {
+            "type": "bool"
+          },
+          "content_default": {
+            "type": "str"
+          }
+        }
+      },
+      "growth": {
+        "type": "object",
+        "keys": [
+          "center",
+          "current_level",
+          "growth_loops",
+          "id",
+          "kind",
+          "label",
+          "levels",
+          "local_compute",
+          "metrics",
+          "mission",
+          "next_actions",
+          "recent_learning",
+          "target_level",
+          "truth_boundary"
+        ],
+        "children": {
+          "id": {
+            "type": "str"
+          },
+          "label": {
+            "type": "str"
+          },
+          "kind": {
+            "type": "str"
+          },
+          "center": {
+            "type": "bool"
+          },
+          "mission": {
+            "type": "str"
+          },
+          "local_compute": {
+            "type": "str"
+          },
+          "truth_boundary": {
+            "type": "str"
+          },
+          "current_level": {
+            "type": "object",
+            "keys": [
+              "id",
+              "label",
+              "minimum_score",
+              "next_level",
+              "progress_to_next",
+              "score",
+              "summary"
+            ],
+            "children": {
+              "id": {
+                "type": "str"
+              },
+              "label": {
+                "type": "str"
+              },
+              "minimum_score": {
+                "type": "int"
+              },
+              "summary": {
+                "type": "str"
+              },
+              "score": {
+                "type": "int"
+              },
+              "next_level": {
+                "type": "NoneType"
+              },
+              "progress_to_next": {
+                "type": "float"
+              }
+            }
+          }
+        }
+      },
+      "roots": {
+        "type": "array",
+        "length": 9,
+        "sample_shape": [
+          {
+            "type": "object",
+            "keys": [
+              "id",
+              "kind",
+              "label",
+              "strength",
+              "summary"
+            ],
+            "children": {
+              "id": {
+                "type": "str"
+              },
+              "label": {
+                "type": "str"
+              },
+              "kind": {
+                "type": "str"
+              },
+              "strength": {
+                "type": "float"
+              },
+              "summary": {
+                "type": "str"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "keys": [
+              "id",
+              "kind",
+              "label",
+              "strength",
+              "summary"
+            ],
+            "children": {
+              "id": {
+                "type": "str"
+              },
+              "label": {
+                "type": "str"
+              },
+              "kind": {
+                "type": "str"
+              },
+              "strength": {
+                "type": "float"
+              },
+              "summary": {
+                "type": "str"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "keys": [
+              "id",
+              "kind",
+              "label",
+              "strength",
+              "summary"
+            ],
+            "children": {
+              "id": {
+                "type": "str"
+              },
+              "label": {
+                "type": "str"
+              },
+              "kind": {
+                "type": "str"
+              },
+              "strength": {
+                "type": "float"
+              },
+              "summary": {
+                "type": "str"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "safe_metrics": {
+    "ok": true,
+    "product": "Cevita / 能力进化体",
+    "privacy.ok": true,
+    "growth.current_level.score": 100
+  }
+}

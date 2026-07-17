@@ -1,0 +1,27 @@
+{
+  "product": "Cevita / 能力进化体",
+  "system_name": "Cevita Neuron Evolution System / 能力进化体神经元养成系统",
+  "package_version": "0.5.0",
+  "package_kind": "wisdom_tree_10_neurons",
+  "runtime_dir": "runtime",
+  "neuron_count": 10,
+  "min_release_package_bytes": 11000000,
+  "privacy": {
+    "local_only": true,
+    "network_upload": false,
+    "default_content_capture": "metadata_and_user_approved_text_only",
+    "tester_snapshot_policy": "release package contains selected Cevita core/plugin source snapshots, sanitized evidence summaries, hashes, generated visuals and local tester feedback scripts; raw private memory bodies are not shipped",
+    "truth_boundary": "This package grows a local wisdom tree from this package's local runtime state, bundled approved seed evidence and generated reports on the current computer. It does not claim that base model weights changed, and it does not scan private computer data without explicit authorization."
+  },
+  "quality_gate": {
+    "require_ten_neurons": true,
+    "require_self_evolution_loop": true,
+    "require_no_legacy_route_content": true,
+    "require_exported_graph": true,
+    "require_release_assets": true,
+    "require_source_snapshot": true,
+    "require_neuron_cards": true,
+    "require_min_package_size": true,
+    "require_external_tester_feedback": true
+  }
+}

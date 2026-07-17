@@ -1,0 +1,76 @@
+{
+  "product": "Cevita / 能力进化体",
+  "system": "Cevita Neuron Evolution System / 能力进化体神经元养成系统",
+  "package_version": "0.5.0",
+  "created_at": "2026-07-16 00:34:57",
+  "snapshot_policy": "sanitized runtime evidence only; raw private memory bodies are not shipped",
+  "sources_found": 11,
+  "sources": [
+    {
+      "name": "memory_tree",
+      "bytes": 65600,
+      "sha256": "157CFEB627B8D5CEA7AEA6DA48C07CA3554922F9B9E81EDDDB2FE104C2F602CB",
+      "last_modified": "2026-07-16 00:34:30"
+    },
+    {
+      "name": "mini_model",
+      "bytes": 15291,
+      "sha256": "A4940A7B76F7DDE77BBF2AABF226369DC548A3846AE3F54774DA3E87ACA74AE7",
+      "last_modified": "2026-07-16 00:34:31"
+    },
+    {
+      "name": "mini_model_rules",
+      "bytes": 11557,
+      "sha256": "04928B1E725E64A3C85839014190BEDB91C2E517535C4CA91857B24F7CB4809F",
+      "last_modified": "2026-07-16 00:34:31"
+    },
+    {
+      "name": "software_assets",
+      "bytes": 8819,
+      "sha256": "B6535D07CB64045B03E40AFDCC925CA8E51F2974FAD38548D6760C9617D20913",
+      "last_modified": "2026-07-15 14:49:47"
+    },
+    {
+      "name": "learning_vault_manifest",
+      "bytes": 9349,
+      "sha256": "500417719BE53178801E515AE861CBE8BAC45EBDD801A38A8A58C67EAECEA8BC",
+      "last_modified": "2026-07-16 00:34:25"
+    },
+    {
+      "name": "life_state",
+      "bytes": 14135,
+      "sha256": "B402BD925FBE656A6C094F65E4A65FDFC21DD42A1FF7AD92F7369E49BC133BB4",
+      "last_modified": "2026-07-16 00:34:31"
+    },
+    {
+      "name": "self_evolution_latest",
+      "bytes": 2535,
+      "sha256": "9DD87427B52C8A7C72586071834857891F821A53D073F4AB6EF10273CD6C1071",
+      "last_modified": "2026-07-16 00:34:31"
+    },
+    {
+      "name": "problem_loop_latest",
+      "bytes": 1979,
+      "sha256": "03D96718B41BC66649F19C225CA3D14051FAEAAAAE7403069D1DF92E9966DF31",
+      "last_modified": "2026-07-16 00:34:31"
+    },
+    {
+      "name": "life_kernel_latest",
+      "bytes": 8199,
+      "sha256": "C11E046E6DB174B957D6AEB1E524C75506E0C6434C8767CCAC46D14F83888335",
+      "last_modified": "2026-07-16 00:34:31"
+    },
+    {
+      "name": "four_layer_enforcement_latest",
+      "bytes": 65246,
+      "sha256": "25E7FD842C1BE6046D292ACB626114689BBA461F08D756EB8B4C85C645BCC4DB",
+      "last_modified": "2026-07-16 00:34:33"
+    },
+    {
+      "name": "self_check_latest",
+      "bytes": 32125,
+      "sha256": "4877AB9F4A07AEDCAFEA0965AD49260B96320E3526D9A66E516E32F29A395E05",
+      "last_modified": "2026-07-16 00:34:31"
+    }
+  ]
+}

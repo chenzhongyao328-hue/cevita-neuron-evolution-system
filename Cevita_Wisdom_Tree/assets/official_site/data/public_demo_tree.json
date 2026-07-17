@@ -1,0 +1,137 @@
+{
+  "ok": true,
+  "product": "Cevita / 能力进化体",
+  "model": "public-cevita-wisdom-tree-v1",
+  "generated_for": "public product demo",
+  "privacy": {
+    "local_only": true,
+    "content_read": false,
+    "blocked": ["passwords", "banking", "payment", "private_chat", "browser_content", "screenshots", "email_body", "wechat_content"]
+  },
+  "soil": {
+    "label": "本地安全土壤 / Local Safety Soil",
+    "summary": "权限、隐私、质量门、纠错、学习仓库和磁盘管理构成 Cevita 的根系。"
+  },
+  "growth": {
+    "label": "深度学习自我进化成长的智能体",
+    "english": "Deep-Learning Self-Evolving Growth Agent",
+    "mission": "从每一次任务、纠错、质量门和交付证据中成长，让能力从学生、助理、专业人士、专家、博士级持续进化到行业领先者。",
+    "current_level": "Specialist / 专业人士",
+    "target_level": "Industry Leader / 行业领先者",
+    "score": 42
+  },
+  "roots": [
+    {
+      "id": "root-startup",
+      "label": "启动加载 / Startup",
+      "summary": "开机常驻、任务跟随、启动上下文和项目识别。"
+    },
+    {
+      "id": "root-privacy",
+      "label": "隐私边界 / Privacy",
+      "summary": "默认只记录授权元数据，不读取密码、银行、私密聊天、浏览器、邮件正文、微信和截图。"
+    },
+    {
+      "id": "root-permission",
+      "label": "权限预检 / Permission",
+      "summary": "文件、系统、浏览器、安装动作先做权限预检和审计。"
+    },
+    {
+      "id": "root-quality",
+      "label": "质量门 / Quality Gate",
+      "summary": "文档、图片、网站、安装包交付前必须通过检查或截图验证。"
+    },
+    {
+      "id": "root-correction",
+      "label": "纠错学习 / Correction",
+      "summary": "用户纠正进入本地记忆，重复问题提升为规则、脚本和检查器。"
+    },
+    {
+      "id": "root-learning",
+      "label": "学习仓库 / Learning Vault",
+      "summary": "授权来源、学习笔记、知识索引和成长计划沉淀在本地。"
+    },
+    {
+      "id": "root-assets",
+      "label": "软件资产 / Software Assets",
+      "summary": "记录本地工具、运行环境和可复用能力。"
+    },
+    {
+      "id": "root-disk",
+      "label": "磁盘管理 / Disk Stewardship",
+      "summary": "优先选择有空间的磁盘，审计临时文件和缓存，不删除交付物。"
+    }
+  ],
+  "trunks": [
+    {
+      "id": "public-cevita-core",
+      "label": "能力进化主干",
+      "english": "Capability Evolution Trunk",
+      "summary": "把任务、纠错、交付证据和本地学习沉淀成持续成长的个人能力树。",
+      "weight": 1.08
+    },
+    {
+      "id": "public-local-resident",
+      "label": "本地常驻智能体",
+      "english": "Local Resident Agent",
+      "summary": "用户授权后跟随工作流运行，默认只学习元数据和任务结构。",
+      "weight": 0.98
+    },
+    {
+      "id": "public-privacy-safety",
+      "label": "隐私与权限系统",
+      "english": "Privacy and Permission System",
+      "summary": "用明确授权、拒绝清单和本地优先原则保护用户资料。",
+      "weight": 1.0
+    },
+    {
+      "id": "public-quality-learning",
+      "label": "质量门与自我学习",
+      "english": "Quality Gate and Self-Learning",
+      "summary": "把失败、纠错、检查结果转成可执行规则，推动下一次输出进化。",
+      "weight": 0.96
+    },
+    {
+      "id": "public-visual-tree",
+      "label": "3D 智慧树",
+      "english": "3D Wisdom Tree",
+      "summary": "用可旋转、可缩放、可点击的智慧树展示项目、任务、记忆和成长阶段。",
+      "weight": 0.92
+    },
+    {
+      "id": "public-installer",
+      "label": "安装与商业化",
+      "english": "Installer and Commercialization",
+      "summary": "面向 Windows 和 macOS 的安装、说明书、授权、版本更新和国际展示。",
+      "weight": 0.88
+    }
+  ],
+  "branches": [
+    {"id": "demo-consent", "parent": "public-local-resident", "label": "授权启动", "summary": "首次安装询问是否允许跟随任务学习。"},
+    {"id": "demo-metadata", "parent": "public-local-resident", "label": "元数据学习", "summary": "记录任务类型、项目关系、纠错和交付证据，不读取私密内容。"},
+    {"id": "demo-cpu-gpu", "parent": "public-cevita-core", "label": "本机算力", "summary": "使用电脑自身 CPU/GPU 做本地索引、摘要、归档和轻量学习循环。"},
+    {"id": "demo-growth-levels", "parent": "public-cevita-core", "label": "成长阶段", "summary": "从学生、助理、专业人士、专家、博士级成长到行业领先者。"},
+    {"id": "demo-deny-list", "parent": "public-privacy-safety", "label": "拒绝清单", "summary": "密码、银行、支付、私密聊天、浏览器内容、邮件正文和截图默认拒绝。"},
+    {"id": "demo-preflight", "parent": "public-privacy-safety", "label": "权限预检", "summary": "文件、系统、浏览器和安装动作先检查授权和风险层级。"},
+    {"id": "demo-correction", "parent": "public-quality-learning", "label": "纠错沉淀", "summary": "用户纠正转为规则、脚本或质量门。"},
+    {"id": "demo-gates", "parent": "public-quality-learning", "label": "交付检查", "summary": "网页、文件、图片和安装包交付前用自动化或截图检查。"},
+    {"id": "demo-rotate", "parent": "public-visual-tree", "label": "旋转缩放", "summary": "拖拽旋转，滚轮缩放，点击节点查看说明。"},
+    {"id": "demo-memory-tree", "parent": "public-visual-tree", "label": "记忆树结构", "summary": "根是安全，干是主项目，枝是任务，叶是记忆和证据。"},
+    {"id": "demo-package", "parent": "public-installer", "label": "安装包", "summary": "面向测试用户提供安装、说明、隐私边界和版本说明。"},
+    {"id": "demo-international", "parent": "public-installer", "label": "国际展示", "summary": "中英文说明和多语言入口，便于跨国家用户理解。"}
+  ],
+  "leaves": [
+    {"parent": "demo-consent", "label": "用户点同意后启动", "summary": "没有明确授权不读取私密内容。"},
+    {"parent": "demo-metadata", "label": "任务关系图", "summary": "把项目、任务、纠错、交付证据连接起来。"},
+    {"parent": "demo-cpu-gpu", "label": "低 token 本地循环", "summary": "本地索引、摘要和复用减少重复消耗。"},
+    {"parent": "demo-growth-levels", "label": "专业化进化", "summary": "能力阶段随证据和质量门增长。"},
+    {"parent": "demo-deny-list", "label": "隐私默认拒绝", "summary": "敏感内容需要明确授权和过滤规则。"},
+    {"parent": "demo-preflight", "label": "审计日志", "summary": "关键动作留下本地审计记录。"},
+    {"parent": "demo-correction", "label": "错误变规则", "summary": "重复错误进入硬规则或检查器。"},
+    {"parent": "demo-gates", "label": "截图验证", "summary": "视觉和网页交付必须检查真实渲染。"},
+    {"parent": "demo-rotate", "label": "3D 交互", "summary": "用户可查看每个枝叶代表什么能力。"},
+    {"parent": "demo-memory-tree", "label": "持续生长", "summary": "新任务和新证据会成为新的枝叶。"},
+    {"parent": "demo-package", "label": "安全安装", "summary": "安装说明包含权限边界和隐私说明。"},
+    {"parent": "demo-international", "label": "公开预售页", "summary": "展示产品能力，不暴露用户真实业务数据。"}
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "name": "mini_model",
+  "source_path": "D:\\Cevita\\runtime\\index\\mini_model.json",
+  "bytes": 15291,
+  "sha256": "A4940A7B76F7DDE77BBF2AABF226369DC548A3846AE3F54774DA3E87ACA74AE7",
+  "last_modified": "2026-07-16 00:34:31",
+  "redaction": "Content is summarized for tester delivery. Private text values are not copied into this release snapshot.",
+  "json_counts": {
+    "dicts": 45,
+    "lists": 42,
+    "strings": 305,
+    "numbers": 71,
+    "booleans": 44,
+    "nulls": 1
+  },
+  "json_shape": {
+    "type": "object",
+    "keys": [
+      "agent_interfaces",
+      "audit_id",
+      "engine",
+      "learning_vault",
+      "local_compute",
+      "memory_counts",
+      "model",
+      "ok",
+      "outputs",
+      "privacy",
+      "problem_loop",
+      "project",
+      "public_name",
+      "quality_contract",
+      "reason",
+      "rules",
+      "self_evolution",
+      "skill_scores",
+      "token_free",
+      "truth_boundary",
+      "updated_at",
+      "version"
+    ],
+    "children": {
+      "ok": {
+        "type": "bool"
+      },
+      "model": {
+        "type": "str"
+      },
+      "public_name": {
+        "type": "str"
+      },
+      "version": {
+        "type": "str"
+      },
+      "updated_at": {
+        "type": "str"
+      },
+      "project": {
+        "type": "str"
+      },
+      "reason": {
+        "type": "str"
+      },
+      "engine": {
+        "type": "str"
+      }
+    }
+  },
+  "safe_metrics": {
+    "ok": true,
+    "version": "0.3.25-cross-platform-release",
+    "local_compute.ok": true,
+    "local_compute.version": "0.3.20-idle-gpu-policy-party-table-guard",
+    "self_evolution.score": 100,
+    "self_evolution.ok": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "four_layer_enforcement_latest",
+  "source_path": "D:\\Cevita\\runtime\\reports\\four_layer_enforcement_latest.json",
+  "bytes": 65246,
+  "sha256": "25E7FD842C1BE6046D292ACB626114689BBA461F08D756EB8B4C85C645BCC4DB",
+  "last_modified": "2026-07-16 00:34:33",
+  "redaction": "Content is summarized for tester delivery. Private text values are not copied into this release snapshot.",
+  "parse_error": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)"
+}

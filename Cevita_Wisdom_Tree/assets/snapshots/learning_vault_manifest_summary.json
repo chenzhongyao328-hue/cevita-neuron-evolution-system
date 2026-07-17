@@ -1,0 +1,9 @@
+{
+  "name": "learning_vault_manifest",
+  "source_path": "D:\\Cevita\\runtime\\learning_vault\\manifest.json",
+  "bytes": 9349,
+  "sha256": "500417719BE53178801E515AE861CBE8BAC45EBDD801A38A8A58C67EAECEA8BC",
+  "last_modified": "2026-07-16 00:34:25",
+  "redaction": "Content is summarized for tester delivery. Private text values are not copied into this release snapshot.",
+  "parse_error": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)"
+}

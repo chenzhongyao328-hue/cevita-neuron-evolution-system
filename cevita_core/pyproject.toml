@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cevita-core"
+version = "0.3.25"
+description = "Cevita local-first capability evolution core with verified cross-platform release distribution"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+cevita = "cevita.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cevita*"]
+

@@ -1,0 +1,341 @@
+{
+  "product": "Cevita / 能力进化体",
+  "system": "Cevita Neuron Evolution System / 能力进化体神经元养成系统",
+  "package_version": "0.5.0",
+  "created_at": "2026-07-16 00:34:58",
+  "policy": "selected Cevita core and plugin source snapshot; generated caches, dependencies and blocked experiment markers are excluded",
+  "copied_count": 66,
+  "skipped_count": 89,
+  "files": [
+    {
+      "path": "assets/source_snapshot/cevita_core/__init__.py",
+      "bytes": 137,
+      "sha256": "0B003ED68FED76BEB9E3449A6273181874AAB80B7584F3AC14B29F6063CD2F10"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/asset_registry.py",
+      "bytes": 20225,
+      "sha256": "CAAF215BB77FF1F1B400CAEC76388464F0D4AD5C1430920BA9B5B2BB0D247080"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/auth.py",
+      "bytes": 7552,
+      "sha256": "1B17779BB2FFE14C6BF5CC99F1FBD2715B29464567150C43A1C26B0CA67FDB1C"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/cleanup.py",
+      "bytes": 21257,
+      "sha256": "5A1E080429F17E693A41201CECAF1B5CF2BDC3AE75519BF383EE79D7E5596735"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/cli.py",
+      "bytes": 63182,
+      "sha256": "1F0F6ADDE0A2C15159B0584ED30B6109549588C31F1AE56563F85FD264D2F494"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/config.py",
+      "bytes": 11248,
+      "sha256": "69A067D7812E4A173133A795B997880F08A3CA9E126253A4C3B2674E076244FB"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/context.py",
+      "bytes": 9680,
+      "sha256": "1B7C78A42BDC3B66BD00811C28ABF36EFEDBFFEF54D3F3C040D42E29F53EA24F"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/daemon.py",
+      "bytes": 14858,
+      "sha256": "AC4432F2F7D1345CA15D9307A5E2A4DB0CB26DDD73461DD8293B508AB3EFEFD8"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/delivery_protocol.py",
+      "bytes": 7714,
+      "sha256": "5F87E8A8DA23317BA24A3770F13728E02DBBCA433F6ED837F75CF9FACF075B1D"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/evolution_cycle.py",
+      "bytes": 12999,
+      "sha256": "BD3B2A28F82F61725E0C883ED9D9BF62C6B1F0C3A388C106F30B489619347F05"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/graph_export.py",
+      "bytes": 4736,
+      "sha256": "B68ACAD1AFD6BB9326B84F67C3D1B27DAB8E3C80F5846E45671D01F0065A18A7"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/learning.py",
+      "bytes": 1675,
+      "sha256": "53085AF2D18419F0DC57835C5624C78A8E45EA93D91A87BD7BED921075EB5E8F"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/learning_vault.py",
+      "bytes": 40354,
+      "sha256": "897EF96946BD4E336FB9E061E26E6DA90B83783F2A8E6E8D8E24451F3D5DB6AB"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/license_server.py",
+      "bytes": 14946,
+      "sha256": "C0AAAA50391E33BAE5DF6D1B493CB9AFEC0A2CB3DF1F866D2D8F17E793E2C254"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/licensing.py",
+      "bytes": 63125,
+      "sha256": "45582CCC646C6EF86BED2482CA4F761619E60F0204E5CD63839610DB23C7A4CD"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/life_kernel.py",
+      "bytes": 15869,
+      "sha256": "70774AF4D3D0A7935BF61B6988FB1AB9F13DBC45C6B3D35D90DCADD792C789CD"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/local_compute.py",
+      "bytes": 11715,
+      "sha256": "BDD95B19B429EF716D84270B39944CA9C1E0872095D96C5FCF28EF0F8ABA703A"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/local_learning.py",
+      "bytes": 867,
+      "sha256": "AA1D05614FF69E0A5687A1F1CE13A3FE6BEFFCAE39743956B63A3725EFA6DC46"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/mcp_server.py",
+      "bytes": 97389,
+      "sha256": "C2E1CF1955F2AA0CA0A9EE4FA6A863F7BD7A8610FD0E95F980BCAA4B4940D816"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/memory_tree.py",
+      "bytes": 11305,
+      "sha256": "0A8475D9CBA7D3E297D23C89D5EBC6F6E6A5FB43F29637C37FA850BC28ADF4EC"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/mini_model.py",
+      "bytes": 23157,
+      "sha256": "52EAB7FCFCF7B6EB05FF3C844106D92B3E48347E40DDDF61ED4C133F54DAA9A0"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/neuron_graph.py",
+      "bytes": 1283,
+      "sha256": "BEA58F69928DE27331C8B495125D192979021EBF8474ACD0861EA9D549691D85"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/onboarding.py",
+      "bytes": 16985,
+      "sha256": "B252A3CE54DF41E25081BAF11446E024AC1415654692736159B277C46ED7522F"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/permission_requests.py",
+      "bytes": 13274,
+      "sha256": "E92826D267532E2440A7D0F025C7F3E2E56E221426C50AE24F2D45F520BDB836"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/permissions.py",
+      "bytes": 9118,
+      "sha256": "74AE31F1F10DA688517232C29E1CEDA3619BC21F29B35A9127BA55E91B53E018"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/privacy.py",
+      "bytes": 10201,
+      "sha256": "851EA5CAEC669DEBD46F31443380219ADBF362308167D840DA1C395139543A3D"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/problem_loop.py",
+      "bytes": 12525,
+      "sha256": "3835D07AFADE9720017F1000562FB16DEBD69157C18464DB330966EC23404AC8"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/quality_gate.py",
+      "bytes": 36900,
+      "sha256": "AE6ACA784802D320ADBE7F7A9F2B3E7080E08F9A8563A772FF156C90D74A3331"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/resident.py",
+      "bytes": 12035,
+      "sha256": "2B4B61B798173B327447878F1F5E004AC93559C37B86B70049D3B6A2C329D515"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/self_evolution.py",
+      "bytes": 5634,
+      "sha256": "B49D0A0CD6FCA08FCD481A28087AEAFAFF6FB589061ED53A084188444EA01CCA"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/store.py",
+      "bytes": 16968,
+      "sha256": "36926A0E91359327E7D4BC18D03866886EDF91DB327BEF82342E9E3EDF436AE4"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/system_diagnostics.py",
+      "bytes": 6027,
+      "sha256": "20D4F685FECAD9756368D82319437FDDD41FB6FC1A24E641EF73D2BA57DDC4A7"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core/update.py",
+      "bytes": 11851,
+      "sha256": "8EE4E6323EAC7BAEA50F05AB696A5F3C3BC1446429E75904BC5644BCA329F30F"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/chairman_file_style_quality_gate_test.py",
+      "bytes": 8147,
+      "sha256": "E29939711FE8815A71524BC645BAC6B8CB6A3F39A767F8152F2155CE967EF100"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/cleanup_smoke_test.py",
+      "bytes": 4783,
+      "sha256": "9F0804230FCFE3A3AA2FF7C5192E6FB4760D5441C3699D212D2CF9614887D716"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/codex_config_smoke_test.py",
+      "bytes": 4456,
+      "sha256": "B4B704958D33BA0112E8B5194ED208502DC8F1ADC828BC85114611B490F83B0D"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/daemon_smoke_test.py",
+      "bytes": 3473,
+      "sha256": "624A04C88C8F6A8D20862C312525205585E01AF28F4F142E18774CCE9044521B"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/delivery_protocol_smoke_test.py",
+      "bytes": 1766,
+      "sha256": "0615037DF39C64B4FE92F14FD4E420AB39797BFBAC8E1D7C59FE85ACC6BCA3E8"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/docx_party_table_quality_gate_test.py",
+      "bytes": 3127,
+      "sha256": "8EB97146FD91879673185272CD9D6A1A57EF02FE9CC1CA6723BC2D5F8107B199"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/mcp_config_smoke_test.py",
+      "bytes": 5369,
+      "sha256": "0DF1A9113B6EDF2DD6816EFABABDD1AD86F4502BFCFED6B2A865C164CB52783C"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/mcp_smoke_test.py",
+      "bytes": 27100,
+      "sha256": "F42391126ACDD414A3AD51A9267A6F1EE774619E7A367469100FE305BF889F74"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/owner_password_prompt_hotfix_test.py",
+      "bytes": 2326,
+      "sha256": "DDA474B93EAE160D7BDC1CD28C7D80EDFC7DFA876A007792C3C3511496C6B61A"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/release_package_smoke_test.py",
+      "bytes": 17398,
+      "sha256": "7F702E9F8103DEB6D424911C488A412DB5367AEB863CFFEAF552104397D1B432"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/run_all_tests.py",
+      "bytes": 2173,
+      "sha256": "6FC2706733475EF4A648811EC2EC72C54B2C0C6A6ED2C81D8DF598941C4186B8"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/smoke_test.py",
+      "bytes": 61103,
+      "sha256": "98801F9271188EE377974676F056582A9432145C9693A263E2CB7E08D1A5DF27"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_core_tests/update_and_activation_flow_test.py",
+      "bytes": 5400,
+      "sha256": "3D78BEEC8EF0B858D453E1B800E36112E2318D9DDF38B780431B9D8D4793AB53"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/.codex-plugin/plugin.json",
+      "bytes": 5994,
+      "sha256": "F82A3105F6816B4B3EC98B280358659AC3ABCD8E231D1CD0461FF440044ECEB8"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/.mcp.json",
+      "bytes": 371,
+      "sha256": "AD8B94339710937F76955069C14477526196A78B3A59D66D95ABF2B16AA89D9B"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/assets/screenshot-cevita-visualizer.png",
+      "bytes": 1129429,
+      "sha256": "BDED751FDBF070C6E2E5791EA6873A72FC96623298C37564496AB4677E4F4337"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/README.md",
+      "bytes": 9072,
+      "sha256": "C7AC25A9E0E2496B2DA4ACF711A223F70D679F86C783E3B864B014E0443A9B8B"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/scripts/collect_cevita_diagnostics.ps1",
+      "bytes": 9865,
+      "sha256": "59DDC8BEAC380E41B553F2424C52DA947736EEB64C22611F5E139A2F232BF6D7"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/scripts/install_cevita.ps1",
+      "bytes": 11170,
+      "sha256": "C4D11CF3A6E4FEEFA4AD4023AE29CB4C23426242E97D97F8FD3B40016389991D"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/scripts/start_cevita_agent.ps1",
+      "bytes": 2209,
+      "sha256": "2D5B94E0D65E66F6E7755FB744AB63C620A3CD1DD07193C24821F5E19B3C7CA0"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/scripts/stop_cevita_runtime.ps1",
+      "bytes": 1064,
+      "sha256": "1750927E8E4230EA46D4BA498B01FD0D17C17AAA4027FDD33E4B68599AB04467"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/scripts/test_cevita_mcp_server.ps1",
+      "bytes": 602,
+      "sha256": "D2273EE527DC20727E6E4C4EB19C2B270A1B1346D3D3155DFE28C7122F10C576"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/scripts/uninstall_cevita_tester.ps1",
+      "bytes": 3964,
+      "sha256": "8414C0E0F706CF241A55DBDF858485E34018801553138BCC30334A36957F19F9"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/scripts/upgrade_cleanup.ps1",
+      "bytes": 10265,
+      "sha256": "1C838B046A3A85E1D7D86607343EE1F51337695613CAC9DA5B29094AFAF791B0"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/skills/cevita-orchestrator/agents/openai.yaml",
+      "bytes": 186,
+      "sha256": "D70C455A56CC360A33EAA8106AC5437038AA9DB91DB0CD85D2AE8BF878F85EFA"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/skills/cevita-orchestrator/references/routing_matrix.md",
+      "bytes": 1269,
+      "sha256": "A415E712384067C63FC21AC85D534131DE284221F524FFC9042654DA5A49175D"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/skills/cevita-orchestrator/scripts/route_task.py",
+      "bytes": 11601,
+      "sha256": "ED6226910F18F5159D74C74EC36AB9E8389C710ACB150AF28EB26BA69D6950D1"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/skills/cevita-orchestrator/SKILL.md",
+      "bytes": 4014,
+      "sha256": "2CA622FD3238801C35640E643CB113EC5CD607B1C2C2E9F88CF775CEE3F9BECB"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/skills/cevita-startup/SKILL.md",
+      "bytes": 6773,
+      "sha256": "0ECBB913EB677314E9E2944F8327AD75F3152922A22BA3EF3F08B5B7839D9BF1"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/skills/cleanup-steward/SKILL.md",
+      "bytes": 1678,
+      "sha256": "0EF182AC557D7FB47C19CF2F7BCAF793854D7C27C9E43875290539B9075054D1"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/skills/lesson-capture/SKILL.md",
+      "bytes": 1282,
+      "sha256": "41BF800DDF14546F2D15A6936E36322E36EDFD8B59871246434279EBEE663922"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/skills/project-memory/SKILL.md",
+      "bytes": 1112,
+      "sha256": "9E2774ED4C021FBE4ADF936AE2E4E9DF1F4FFC2D9EE1600B80A42A911B2EAC04"
+    },
+    {
+      "path": "assets/source_snapshot/cevita_plugin/skills/quality-gate/SKILL.md",
+      "bytes": 6335,
+      "sha256": "E455AFC4B15089683E10353895E943D60E0FAB4C4E74A3D5E5A0A866ECE7C119"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+Cevita Wisdom Tree Package
+Version: 0.5.0
+Product: Cevita / 能力进化体
+System: Cevita Neuron Evolution System / 能力进化体神经元养成系统
+
+Purpose:
+- Build the Cevita wisdom tree.
+- Maintain 10 core neurons.
+- Run local evidence-driven deep-learning loops.
+- Promote corrections into rules.
+- Verify self-evolution with quality gates and reports.
+- Ship selected Cevita core/plugin source snapshots.
+- Ship sanitized runtime evidence snapshots and visual assets for tester installation.
+- Ship local tester acceptance and feedback report workflow.
+- Open the generated local wisdom-tree web page from START_HERE and document the local data boundary.
+- Restore the timewitnessapp.online deployed wisdom-tree bundle as the package home page.
+- Add only the visible 查看效果 dashboard button and local data dashboard on top of the official bundle.
+- Add a verified cross-platform download center for Windows, macOS, Linux and Web/PWA.
+- Bundle the latest Cevita 0.3.25 source snapshot and release-distribution checks.

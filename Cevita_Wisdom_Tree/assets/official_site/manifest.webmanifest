@@ -1,0 +1,19 @@
+{
+  "name": "Cevita 能力进化体",
+  "short_name": "Cevita",
+  "description": "Cevita / 能力进化体智慧树与跨平台下载中心",
+  "lang": "zh-CN",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#071d2d",
+  "theme_color": "#0a5960",
+  "icons": [
+    {
+      "src": "/assets/cevita-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

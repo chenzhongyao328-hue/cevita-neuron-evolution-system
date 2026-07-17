@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cevita Orchestrator"
+  short_description: "Routes tasks through Cevita gates."
+  default_prompt: "Use $cevita-orchestrator to route this task before acting."

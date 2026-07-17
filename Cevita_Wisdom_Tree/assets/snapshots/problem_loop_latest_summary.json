@@ -1,0 +1,9 @@
+{
+  "name": "problem_loop_latest",
+  "source_path": "D:\\Cevita\\runtime\\reports\\problem_loop\\problem_loop_latest.json",
+  "bytes": 1979,
+  "sha256": "03D96718B41BC66649F19C225CA3D14051FAEAAAAE7403069D1DF92E9966DF31",
+  "last_modified": "2026-07-16 00:34:31",
+  "redaction": "Content is summarized for tester delivery. Private text values are not copied into this release snapshot.",
+  "parse_error": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)"
+}

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "cevita": {
+      "command": "D:\\python\\python.exe",
+      "args": [
+        "-m",
+        "cevita.mcp_server"
+      ],
+      "env": {
+        "CEVITA_HOME": "D:\\Cevita\\runtime",
+        "PYTHONPATH": "D:\\Cevita\\core",
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8",
+        "CEVITA_REQUIRE_LICENSE": "0"
+      }
+    }
+  }
+}

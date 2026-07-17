@@ -1,0 +1,47 @@
+{
+  "product": "Cevita / 能力进化体",
+  "system_name": "Cevita Neuron Evolution System / 能力进化体神经元养成系统",
+  "version": "0.3.25-cross-platform-release.20260716",
+  "core_version": "0.3.25",
+  "release_date": "2026-07-16",
+  "channel": "tester",
+  "artifacts": {
+    "windows": {
+      "label": "Windows 10/11 universal tester package",
+      "url": "/downloads/0.3.25/Cevita_tester_0.3.25-cross-platform-release.20260716_20260716.zip",
+      "filename": "Cevita_tester_0.3.25-cross-platform-release.20260716_20260716.zip",
+      "size_bytes": 1377288,
+      "sha256": "5E185A7186DDBF76C732576B698966DA4FFB021FCC7B1D7A6D88D496DCA0E494",
+      "requirements": "Windows 10/11, PowerShell 5+ or Python 3.10+",
+      "includes_source": true
+    },
+    "macos_linux": {
+      "label": "macOS and Linux universal tester package",
+      "url": "/downloads/0.3.25/Cevita_macOS_Linux_0.3.25_20260716.tar.gz",
+      "filename": "Cevita_macOS_Linux_0.3.25_20260716.tar.gz",
+      "size_bytes": 1338342,
+      "sha256": "9B8AAEC9E910E746B0B76E81CF0F2756442779C089C429B3660BCB6D85B9F8A1",
+      "requirements": "macOS or Linux, Python 3.10+",
+      "includes_source": true
+    },
+    "web_pwa": {
+      "label": "HarmonyOS, Android and iOS Web/PWA edition",
+      "url": "/?install=pwa",
+      "native_package": false,
+      "requirements": "Modern browser with HTTPS and Add to Home Screen / Install App support"
+    }
+  },
+  "release_notes": [
+    "Added real Windows, macOS and Linux installation entry points.",
+    "Added a unified regression-test runner that no longer depends on a hidden PYTHONPATH.",
+    "Fixed MCP configuration discovery after the plugin moved to the personal Codex marketplace/cache.",
+    "Added website download cards, release metadata, file sizes and SHA256 verification.",
+    "Added Web/PWA access for HarmonyOS, Android and iOS without claiming nonexistent native packages.",
+    "Added a release gate that rejects missing artifacts, checksum mismatches and broken online links."
+  ],
+  "privacy": {
+    "local_first": true,
+    "private_runtime_included": false,
+    "note": "Public packages include source, installers and sanitized release assets; the Chairman's private runtime memory is not included."
+  }
+}

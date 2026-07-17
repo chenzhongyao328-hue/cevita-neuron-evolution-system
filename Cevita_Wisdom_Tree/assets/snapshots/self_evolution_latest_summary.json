@@ -1,0 +1,9 @@
+{
+  "name": "self_evolution_latest",
+  "source_path": "D:\\Cevita\\runtime\\reports\\self_evolution\\self_evolution_latest.json",
+  "bytes": 2535,
+  "sha256": "9DD87427B52C8A7C72586071834857891F821A53D073F4AB6EF10273CD6C1071",
+  "last_modified": "2026-07-16 00:34:31",
+  "redaction": "Content is summarized for tester delivery. Private text values are not copied into this release snapshot.",
+  "parse_error": "Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)"
+}
