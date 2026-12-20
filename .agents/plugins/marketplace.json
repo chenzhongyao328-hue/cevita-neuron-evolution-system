@@ -1,9 +1,21 @@
 {
-  "name": "personal",
+  "name": "cevita-public",
   "interface": {
-    "displayName": "Personal"
+    "displayName": "Cevita"
   },
   "plugins": [
+    {
+      "name": "cevita-tree",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cevita-tree"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
     {
       "name": "cevita",
       "source": {

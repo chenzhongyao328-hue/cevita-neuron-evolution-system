@@ -1,6 +1,10 @@
 # Cevita 下载中心 / Download Center
 
-中文 | [English](#english)
+[中文](#中文) / [English](#english)
+
+**[Cevita 智慧树插件 0.7.0 · Free plugin ZIP](https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/raw/main/downloads/Cevita-Tree-0.7.0.zip)** · [使用说明 / Guide](../plugins/cevita-tree/README.md) · [SHA-256](Cevita-Tree-0.7.0.sha256)
+
+以下为旧版工具包 / Earlier toolkit downloads
 
 ## 中文
 

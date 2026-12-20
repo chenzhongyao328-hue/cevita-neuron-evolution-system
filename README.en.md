@@ -1,20 +1,38 @@
-# Cevita — Capability Evolution System
+# Cevita · Wisdom Tree
 
-[中文](README.md) | English
+[中文](README.md) / [English](README.en.md)
 
-![Cevita Wisdom Tree](Cevita_Wisdom_Tree/assets/visuals/cevita_wisdom_tree_10_neurons.png)
+**Give your assistant a project memory and a checklist that improves with your feedback.**
 
-`Cevita Neuron Evolution System / 能力进化体神经元养成系统`
+[Free plugin download 0.7.0](https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/raw/main/downloads/Cevita-Tree-0.7.0.zip) · [Setup and examples](plugins/cevita-tree/README.md#english) · [Privacy](plugins/cevita-tree/PRIVACY.md) · [Checksum](downloads/Cevita-Tree-0.7.0.sha256)
 
-Cevita is a local-first, evidence-driven personal capability-evolution system. It turns confirmed task facts, user corrections, quality checks, approved knowledge, and execution evidence into a reusable local capability tree, so an agent can grow within user-approved boundaries instead of restarting from zero on every task.
+Published by **chenzhongyao328-hue** · chenzhongyao328-hue@users.noreply.github.com
 
-The current public release includes Cevita Core `v0.3.25`, a Codex Plugin, six Agent Skills, MCP tools, and the 10-neuron Wisdom Tree `v0.5.0`.
+![Cevita interactive Wisdom Tree](downloads/tree-en.jpg)
 
-## What it is, and what it is not
+## How it helps
 
-Cevita can persist approved local memory, load project context, run permission preflight, capture corrections, enforce delivery gates, maintain a controlled learning vault, and leave auditable evidence for capability growth.
+A customer changes a quote’s validity from 30 days to 14. Save that correction once. When you prepare the next quote, Cevita puts the updated check ahead of routine notes. A revised rule invalidates earlier verification.
 
-Cevita does not claim human consciousness. It does not bypass operating-system permissions, does not read passwords, payment data, private chats, email bodies, or arbitrary files by default, and does not claim that the base model weights have automatically changed on the local computer. In the current release, evolution means an auditable loop of memory, rules, scripts, checkers, and evidence.
+- **Learn from approved sources.** Keep summaries, preferences and decisions together with their source. Recall them by project and keyword.
+- **Anticipate gaps.** Flag failed and unverified checks first. Review a quote, revisit a misconception or check text on a small screen.
+- **Improve through feedback.** Turn a bug into a regression check, revisit a project decision or compare research editions. Record what actually passed.
+- **Control upgrades.** Corrections update project rules. You choose when to update the software through the marketplace. Base model weights stay unchanged.
+
+Unzip the package and open `skills/wisdom-tree/Wisdom-Tree.html` for ten interactive branches and six professions. For project memory, use Git, Python 3.10+ and a plugin-enabled Codex desktop environment.
+
+```sh
+codex plugin marketplace add chenzhongyao328-hue/cevita-neuron-evolution-system
+codex plugin add cevita-tree@cevita-public
+```
+
+In a new conversation try “Use Cevita to review my quote project. Which failed check should I revisit first?”
+
+Storage is local and unencrypted. Keep sensitive data out. The tool does not upload records. Your assistant may process commands and results. GitHub installation is independent of public directory review.
+
+## Earlier full toolkit and technical reference
+
+The following sections describe the separate Core 0.3.25 toolkit, six skills, MCP service and original 0.5.0 tree. The 0.7.0 plugin runs independently.
 
 ## Ten core functions
 

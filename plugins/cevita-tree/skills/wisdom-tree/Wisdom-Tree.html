@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Cevita · 能力进化体</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#061620;color:#f2f6ec;font:18px/1.55 "Times New Roman",SimSun,serif}
+button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;padding:6px 10px;border-radius:8px}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}button:hover{background:#17404a}
+header,main,footer{max-width:1200px;margin:auto;padding:18px 4%}header,nav,footer,.summary{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{border-bottom:1px solid #24414a}header b{font-size:27px;letter-spacing:1px}header span{font-size:14px;color:#8dbeae}
+nav button[aria-pressed=true],em{color:#ffcf88}nav{gap:0;font-size:17px}h1,h2,p{margin:0}h1{font-size:clamp(29px,3.5vw,48px);line-height:1.22}
+.intro{margin:10px 0 21px}.intro p{margin-top:7px;color:#b2cec9}#roles{display:flex;flex-wrap:wrap;gap:7px}
+#roles button{border-radius:22px;border:1px solid #30505a;padding:6px 15px;font-size:16px}
+#roles button[aria-pressed=true]{background:#a1efd3;color:#072421;border-color:#a1efd3}
+article{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:3%;margin:10px 0}
+#tree{position:relative;aspect-ratio:1.12;background:radial-gradient(closest-side,#123e49,transparent);isolation:isolate}
+svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+#tree button{position:absolute;transform:translate(-50%,-50%);background:#092532f2;color:#d9f5ef;border:1px solid #437076;padding:6px 8px;min-height:39px;font-size:clamp(15px,1.35vw,19px);line-height:1.14;width:30%;box-shadow:0 4px 14px #03131a55}
+#tree button.suggested{border-color:#68eaba}#tree button[aria-pressed=true]{background:#ffe0a2;color:#152b30;border-color:#fff3d8;box-shadow:0 0 24px #f7c16944}
+#tree small{display:block;font-size:13px;margin-top:4px}#tree button:hover{outline:1px solid #ffe0a2}
+aside{border:1px solid #31535b;border-radius:22px;background:linear-gradient(135deg,#10303b,#0a202b);padding:clamp(16px,2.5vw,32px)}
+em{font-style:normal;letter-spacing:1.5px;font-size:16px}h2{font-size:30px;margin:.25em 0}h3{color:#94e2c9;font-size:17px;margin:20px 0 5px}
+#example{font-size:17px}#question{color:#b5ded9;font-size:17px}#summary{border-top:1px solid #32525a;margin-top:19px;padding-top:13px;font-size:16px;color:#b9d0d2}
+footer{font-size:15px;border-top:1px solid #24414a;color:#9dbbbc;flex-wrap:wrap}#mode{color:#eac887}
+@media(max-width:800px){article{display:flex;flex-direction:column;gap:12px}#tree{width:min(100%,540px)}aside{width:100%}.intro{margin:3px 0 14px}#roles button{padding:5px 11px}#tree button{font-size:15px;padding:5px 3px;width:33%}header{padding-block:10px}body{font-size:17px}}
+@media(max-width:500px){#tree{aspect-ratio:.83}#tree button{font-size:14px}#tree small{font-size:12px}header span{display:none}#roles{gap:5px}#roles button{font-size:15px}nav button{padding-inline:7px}}
+
+body{background:#020912;color:#f4f7fc}
+header,main,footer{max-width:1440px;padding-inline:4%}
+header b{color:#e9ce9f;font-weight:normal;font-size:32px}
+header span{color:#88a9c8}header,footer{border-color:#203348}
+#tree{aspect-ratio:1.29;background:none}
+#art{position:absolute;top:0;left:50%;transform:translateX(-50%);height:100%;max-width:100%;object-fit:contain;mask-image:radial-gradient(ellipse closest-side,#000 80%,#0000 121%);z-index:-1}
+article{grid-template-columns:1.8fr 1fr;gap:2%;margin:20px 0}
+#roles button{color:#c4d9eb;border-color:#25415e;font-size:17px}
+#roles button[aria-pressed=true]{background:#d6eeff;color:#07294c}
+#tree button{width:24%;min-height:44px;padding:7px 6px;font-size:clamp(15px,1.36vw,20px);font-weight:bold;background:linear-gradient(110deg,#081a2efc,#062640ed);border-radius:25px;border-color:#4a85ad;box-shadow:0 3px 18px #000a;color:#e1f5ff}
+#tree button:nth-of-type(n+7){border-color:#967647;background:#161c29f7;color:#ffe3b5}
+#tree button::before{content:'';display:inline-block;width:6px;height:6px;margin:0 8px 3px 1px;border-radius:50%;background:#87d6ff;box-shadow:0 0 9px #41c0ff}
+#tree button:nth-of-type(n+7)::before{background:#ffd791;box-shadow:0 0 9px #ffb153}
+#tree button[aria-pressed=true]{color:#102035;background:linear-gradient(135deg,#fff3cd,#efbc75);border-color:#ffebb7;box-shadow:0 0 22px #fbc96a55}
+#tree button[aria-pressed=true]::before{background:#644c18;box-shadow:none}
+#tree button.suggested{border-color:#ffda90}
+aside{background:linear-gradient(145deg,#10263e,#05111e);border-color:#284461;box-shadow:0 20px 45px #0003}
+h3,#question{color:#91d8ff}.intro p,#summary{color:#b8ccdb}
+@media(max-width:800px){article{display:flex}#tree{width:min(100%,600px)}#tree button{font-size:15px;width:25%;padding:6px 2px}#tree button:before{display:none}}
+@media(max-width:560px){#tree{aspect-ratio:.91}#tree button{font-size:14px;width:30%;min-height:39px}#tree button:nth-of-type(odd){margin-left:2.6%}#tree button:nth-of-type(even){margin-left:-2.6%}#roles button{font-size:15px}header b{font-size:26px}article{margin-top:9px}}
+</style></head>
+<body><header><b>Cevita <span>0.7.0</span></b><nav><button id="zh">中文</button> / <button id="en">English</button></nav></header>
+<main><div class="intro"><h1></h1><p id="intro"></p></div><div id="roles"></div>
+<article><div id="tree"><img id="art" src="wisdom.webp" alt=""></div>
+<aside aria-live="polite"><em></em><h2></h2><p id="explain"></p><h3 id="job"></h3><p id="example"></p><h3 id="ask"></h3><p id="question"></p><p id="summary"></p></aside></article></main>
+<footer><span id="mode"></span><span>chenzhongyao328-hue · Apache 2.0</span></footer>
+<script>
+'use strict'
+const counts=null
+const entries=[
+['记忆连续','Project memory','下次继续时，先找出上次确认的决定，避免重复沟通。','Resume from confirmed decisions instead of repeating the briefing.','上次确定了什么？哪些还没确认？','Which decisions are final and which are open?'],
+['用户习惯','Preferences','把明确的偏好留在对应项目里，换项目时不会误用。','Reuse preferences in the right project without mixing clients.','记住这份报告先写结论，再列证据。','Remember to lead this report with the conclusion, then evidence.'],
+['知识库存','Knowledge','把获准保存的知识摘要与出处放在一起，方便回查。','Keep an approved summary alongside the source you can revisit.','把这条结论和资料版本记在一起。','Save this finding with its source and edition.'],
+['学习循环','Learning loop','先记下容易犯错的地方，用新任务复测，再保留结果。','Record a recurring difficulty and test the lesson on a fresh task.','上次的错误这次还会出现吗？请复测。','Retest the previous failure on this example.'],
+['文件质量','File quality','将必查条件列成清单，交付前逐项核对，标出缺少的证据。','Turn delivery requirements into checks and flag missing evidence.','逐项核对合计、单位和版本。','Check totals, units and revision numbers.'],
+['视觉审美','Visual design','按已确认的视觉要求提示复查字号、间距和小屏显示。','Recall the agreed typography, spacing and small-screen checks.','按上次标准检查最小屏幕上的文字。','Check the smallest screen against our readability rules.'],
+['业务战略','Strategy','结合项目目标提醒下一步，先区分已证实的事实与假设。','Use project goals to identify the next decision and its assumptions.','把这项计划里还没有证据的假设列出来。','Which assumptions in the plan still need evidence?'],
+['本地执行','Local tools','保存验证过的操作步骤，让下次任务能复用成功做法。','Keep proven steps so the next task can reuse a working method.','先复查上次成功的构建步骤是否仍适用。','Check whether the last successful build steps still apply.'],
+['权限安全','Permissions','提醒核对范围和权限。历史记录不能代替新的授权。','Check scope and permission. Past notes cannot authorize a new action.','列出需要我授权的操作，先不要执行。','List actions needing permission before proceeding.'],
+['自我进化','Self-evolution','新纠正会替换旧规则并清除过期结论，复测通过才标为已验证。','A revised rule clears stale evidence. It earns verified status only after a new test.','把这次纠正变成下次必须检查的一项。','Turn this correction into a check for the next task.']]
+const jobs=[
+['销售','Sales',6,'报价前先找出上次谈妥的币种和折扣，提醒复查有效期。','Before quoting, recall the agreed currency and discount and check the expiry.'],
+['教师','Teaching',3,'根据上次易错点设计一道新题，用答题结果检验理解。','Create a fresh question about the last misconception and review the answer.'],
+['设计师','Design',5,'复用已确认的品牌要求，交稿前核对最小屏幕上的字号。','Reuse the brand rules and review text at the smallest supported size.'],
+['开发者','Development',9,'把一次缺陷修复变成回归检查，失败时优先提醒。','Turn a bug fix into a regression check. Failed checks come first.'],
+['项目经理','Management',0,'续接上次会议，列出仍缺负责人或截止日的事项。','Resume from meeting decisions and flag missing owners or dates.'],
+['研究人员','Research',2,'保存资料版本和出处，比较新旧结论，找出冲突。','Keep sources and editions, then compare findings for contradictions.']]
+const $=q=>document.querySelector(q)
+let lang=Number(navigator.language.startsWith('en')),role=0,item=6
+const t=(zh,en)=>lang?en:zh
+
+const coords=[[23,10],[77,10],[12.5,30],[87.5,30],[14,49],[86,49],[19,66],[81,66],[25,87],[75,87]]
+function buttons(target,items,selected,action){
+ const container=$(target)
+ if(!container.querySelector('button'))items.forEach((row,i)=>{
+  const button=document.createElement('button')
+  button.onclick=()=>{action(i);render()}
+  if(target==='#tree'){button.style.left=coords[i][0]+'%';button.style.top=coords[i][1]+'%'}
+  container.append(button)
+ })
+ container.querySelectorAll('button').forEach((b,i)=>{
+  b.setAttribute('aria-pressed',i===selected)
+  b.textContent=items[i][lang]
+  if(target==='#tree'){
+   b.classList.toggle('suggested',i===jobs[role][2])
+   if(counts){const s=document.createElement('small');s.textContent=t('记录 ','Entries ')+counts[i].reduce((a,b)=>a+b,0);b.append(s)}
+  }
+ })
+}
+function render(){
+ document.documentElement.lang=lang?'en':'zh-CN'
+ $('#zh').setAttribute('aria-pressed',!lang);$('#en').setAttribute('aria-pressed',!!lang)
+ $('h1').textContent=t('能力进化体 · 智慧树','Cevita Wisdom Tree')
+ document.title=$('h1').textContent
+ $('#intro').textContent=t('选择职业，查看一个工作场景。点开树上的十项能力，试试对应的提问。','Choose a profession, then select a branch for a question you can try.')
+ buttons('#roles',jobs,role,i=>{role=i;item=jobs[i][2]})
+ buttons('#tree',entries,item,i=>item=i)
+ const e=entries[item],j=jobs[role]
+ $('em').textContent=String(item+1).padStart(2,'0')+' / 10'
+ $('h2').textContent=e[lang];$('#explain').textContent=e[2+lang]
+ $('#job').textContent=j[lang]+t(' · 使用场景',' · Example')
+ $('#example').textContent=j[3+lang]
+ $('#ask').textContent=t('可以这样问','Try asking');$('#question').textContent=e[4+lang]
+ $('#mode').textContent=counts?t('本地统计快照 · 重新生成可刷新','Local snapshot · Regenerate to refresh'):t('功能演示 · 不读取个人记录','Interactive guide · No personal data loaded')
+ $('#summary').textContent=counts?counts[item].map((n,i)=>t(['笔记','待验证','未通过','已验证'][i],['Notes','Pending','Failed','Verified'][i])+' '+n).join(' · '):t('实际核验需由助手或用户执行。只有记录了结果，验证状态才会改变。','You or your assistant perform the checks. Status changes only when a result is recorded.')
+}
+$('#zh').onclick=()=>{lang=0;render()};$('#en').onclick=()=>{lang=1;render()};render()
+</script></body></html>
+

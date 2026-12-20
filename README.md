@@ -1,20 +1,38 @@
 # Cevita 能力进化体
 
-中文 | [English](README.en.md)
+[中文](README.md) / [English](README.en.md)
 
-![Cevita Wisdom Tree](Cevita_Wisdom_Tree/assets/visuals/cevita_wisdom_tree_10_neurons.png)
+**让助手记住上次的决定，在下一次动手前提醒你容易漏掉的事。**
 
-`Cevita Neuron Evolution System / 能力进化体神经元养成系统`
+[免费下载智慧树插件 0.7.0](https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/raw/main/downloads/Cevita-Tree-0.7.0.zip) · [安装与使用](plugins/cevita-tree/README.md) · [隐私说明](plugins/cevita-tree/PRIVACY.md) · [校验值](downloads/Cevita-Tree-0.7.0.sha256)
 
-Cevita 是一个本地优先、证据驱动的个人能力进化系统。它把任务事实、用户纠正、质量检查、可信资料和执行证据组织成可复用的本地能力树，让智能体在用户授权范围内持续积累经验，而不是每次任务都从零开始。
+发布者 **chenzhongyao328-hue** · chenzhongyao328-hue@users.noreply.github.com
 
-当前公开版本包含 Cevita Core `v0.3.25`、Codex Plugin、6 个 Agent Skills、MCP 工具和 10 神经元智慧树 `v0.5.0`。
+![Cevita 十项能力交互智慧树](downloads/tree-zh.jpg)
 
-## 它是什么，也不是什么
+## 新版怎样帮你省时间
 
-Cevita 会保存经过确认的本地记忆、加载项目上下文、执行权限预检、记录纠错、运行质量门、维护学习库存，并为每次能力成长留下可核验报告。
+假设客户把报价有效期从 30 天改成了 14 天。你只需告诉助手一次，把要求记在这个项目下。下次准备报价时，它会优先提醒你复查有效期。若规则再次改变，旧的验证结果自动失效。
 
-Cevita 不宣称拥有人的意识，不会绕过操作系统权限，不会默认读取密码、支付数据、私人聊天、邮件正文或任意文件，也不表示底层大模型权重已经在本机自动训练改变。“进化”在当前版本中指可审计的规则、记忆、脚本、检查器和证据闭环。
+- **自己积累知识**　把你同意保存的知识摘要和来源放在一起。下次按项目、职业和任务关键词查找。
+- **提前想到遗漏**　优先提醒上次失败或尚未完成的检查。销售可以复查报价，教师可以复习易错点，设计师可以复查小屏可读性。
+- **从纠正中进化**　开发者把缺陷变成回归检查，项目经理复查待办事项，研究人员追踪资料版本。实际复测后再记录是否通过。
+- **更新有边界**　项目规则随新纠正更新。软件版本可由用户通过插件源升级，模型权重不会改变。
+
+解压后双击 `skills/wisdom-tree/Wisdom-Tree.html` 即可浏览六种职业和十项能力。要在桌面助手中保存并调用本地记忆，请安装 Git、Python 3.10+ 和支持插件的 Codex，再运行下面两条命令。
+
+```sh
+codex plugin marketplace add chenzhongyao328-hue/cevita-neuron-evolution-system
+codex plugin add cevita-tree@cevita-public
+```
+
+新会话试用：“用 Cevita 帮我看一下报价项目里上次没通过的检查，建议今天先做什么。”
+
+本地记录使用明文数据库，请勿保存敏感信息。插件本身没有上传功能，助手可能处理命令及返回内容。GitHub 可直接安装，公共目录的上架状态以官方审核结果为准。
+
+## 早期完整工具包与技术参考
+
+以下内容介绍旧版 Core 0.3.25、六个技能、MCP 服务和 0.5.0 智慧树。它们单独提供，不需要安装这些工具即可使用上面的 0.7.0 插件。
 
 ## 10 个核心功能
 
