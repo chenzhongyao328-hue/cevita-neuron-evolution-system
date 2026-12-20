@@ -1,7 +1,7 @@
 {
   "name": "cevita-tree",
-  "version": "0.7.0",
-  "description": "A local Wisdom Tree for project memory, sourced learning and verified corrections. 本地智慧树，记住项目决定，将纠正变成可验证的检查项。",
+  "version": "0.7.1",
+  "description": "Keep approved project notes, find unresolved checks and revisit corrections on your desktop.",
   "author": {
     "name": "chenzhongyao328-hue",
     "email": "chenzhongyao328-hue@users.noreply.github.com"
@@ -10,20 +10,51 @@
   "license": "Apache-2.0",
   "skills": "./skills/",
   "interface": {
-    "displayName": "Cevita 能力进化体 · Wisdom Tree",
-    "shortDescription": "Remember decisions, flag missing checks and learn from corrections.",
+    "displayName": "Cevita Wisdom Tree",
+    "shortDescription": "Remember project decisions",
     "developerName": "chenzhongyao328-hue",
     "category": "Productivity",
     "brandColor": "#136D67",
     "logo": "./icon.svg",
     "defaultPrompt": [
-      "用能力进化体帮我查看这个项目还需要核对什么。",
-      "Show my project’s Wisdom Tree and unresolved checks."
+      "Which checks are still open in my quote project?",
+      "Show the Wisdom Tree for my design project."
     ],
     "privacyPolicyURL": "https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/blob/main/plugins/cevita-tree/PRIVACY.md",
     "termsOfServiceURL": "https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/blob/main/LICENSE",
     "websiteURL": "https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system",
-    "longDescription": "Keep project decisions and their sources on your computer. Review failed checks before the next task, replace outdated requirements and explore your progress across ten branches. Includes a bilingual offline guide and six professional scenarios. Requires local Python 3.10 or later."
+    "longDescription": "Keep project decisions, approved notes and sources together. Turn corrections into checks and surface unresolved items before your next task. A revised requirement clears the previous result. Explore ten branches of progress in English or Chinese. Designed for desktop users with Python 3.10 or later. Records stay in a local unencrypted database. The host assistant can see commands and results. You or your assistant perform the checks.",
+    "composerIcon": "./icon.svg",
+    "supportURL": "https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/issues",
+    "capabilities": [
+      "Project memory",
+      "Sourced notes",
+      "Correction tracking",
+      "Offline Wisdom Tree"
+    ]
   },
-  "requires_local_executor": true
+  "requires_local_executor": true,
+  "keywords": [
+    "cevita",
+    "project memory",
+    "verified corrections",
+    "wisdom tree",
+    "能力进化体",
+    "智慧树"
+  ],
+  "repository": "https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system",
+  "extensions": {
+    "com.openai": {
+      "publication": {
+        "countries": [],
+        "release_notes": "Desktop project memory, bilingual Wisdom Tree and revision-aware checks.",
+        "translations": {
+          "zh-CN": {
+            "subtitle": "记住项目决定，提前提醒待核对事项",
+            "description": "能力进化体按项目保存经你同意的摘要、来源和纠正，优先提醒未解决的事项。修改规则会使旧验证结果失效。可从中英文智慧树查看十项能力和六种职业示例。需要支持本地执行的桌面助手和 Python 3.10 以上版本。记录以明文保存，宿主助手可看到命令与结果，检查由你或助手实际执行。"
+          }
+        }
+      }
+    }
+  }
 }

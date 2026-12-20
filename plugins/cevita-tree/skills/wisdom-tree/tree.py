@@ -1,4 +1,4 @@
-"""Cevita Wisdom Tree 0.7.0. Local, project-scoped, standard library only."""
+"""Cevita Wisdom Tree 0.7.1. Local, project-scoped, standard library only."""
 import argparse
 import base64
 import hashlib
@@ -11,7 +11,7 @@ import sys
 from contextlib import closing
 from datetime import datetime, timezone
 
-VERSION = "0.7.0"
+VERSION = "0.7.1"
 ROLES = {
     "general": ([1, 2, 10], "核对最新决定、偏好和未解决的纠正。", "Check the latest decision, preferences and unresolved corrections."),
     "sales": ([7, 1, 5], "核对报价版本、币种、有效期和下一次跟进日期。", "Check quote version, currency, expiry and next follow-up date."),

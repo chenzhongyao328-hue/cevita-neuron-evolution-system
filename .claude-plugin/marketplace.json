@@ -1,0 +1,18 @@
+{
+  "name": "cevita-public",
+  "metadata": {
+    "description": "Cevita desktop tools for project memory and verified corrections. 能力进化体本地助手。"
+  },
+  "owner": {
+    "name": "chenzhongyao328-hue",
+    "email": "chenzhongyao328-hue@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "cevita-tree",
+      "source": "./plugins/cevita-tree",
+      "description": "Project memory, sourced notes and correction checks in a bilingual Wisdom Tree. 本地项目记忆、知识学习和纠错验证。",
+      "category": "productivity"
+    }
+  ]
+}

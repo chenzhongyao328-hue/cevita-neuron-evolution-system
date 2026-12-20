@@ -2,7 +2,9 @@
 
 [中文](#中文) / [English](#english)
 
-**[Cevita 智慧树插件 0.7.0 · Free plugin ZIP](https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/raw/main/downloads/Cevita-Tree-0.7.0.zip)** · [使用说明 / Guide](../plugins/cevita-tree/README.md) · [SHA-256](Cevita-Tree-0.7.0.sha256)
+**[Cevita 智慧树插件 0.7.1 · Free plugin ZIP](https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/raw/main/downloads/Cevita-Tree-0.7.1.zip)** · [使用说明 / Guide](../plugins/cevita-tree/README.md) · [SHA-256](Cevita-Tree-0.7.1.sha256)
+
+[Claude Code 安装指南 / Claude Code setup](../CLAUDE-CODE.md)
 
 以下为旧版工具包 / Earlier toolkit downloads
 

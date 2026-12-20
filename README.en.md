@@ -4,7 +4,7 @@
 
 **Give your assistant a project memory and a checklist that improves with your feedback.**
 
-[Free plugin download 0.7.0](https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/raw/main/downloads/Cevita-Tree-0.7.0.zip) · [Setup and examples](plugins/cevita-tree/README.md#english) · [Privacy](plugins/cevita-tree/PRIVACY.md) · [Checksum](downloads/Cevita-Tree-0.7.0.sha256)
+[Free plugin download 0.7.1](https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/raw/main/downloads/Cevita-Tree-0.7.1.zip) · [Setup and examples](plugins/cevita-tree/README.md#english) · [Privacy](plugins/cevita-tree/PRIVACY.md) · [Checksum](downloads/Cevita-Tree-0.7.1.sha256)
 
 Published by **chenzhongyao328-hue** · chenzhongyao328-hue@users.noreply.github.com
 
@@ -19,11 +19,20 @@ A customer changes a quote’s validity from 30 days to 14. Save that correction
 - **Improve through feedback.** Turn a bug into a regression check, revisit a project decision or compare research editions. Record what actually passed.
 - **Control upgrades.** Corrections update project rules. You choose when to update the software through the marketplace. Base model weights stay unchanged.
 
-Unzip the package and open `skills/wisdom-tree/Wisdom-Tree.html` for ten interactive branches and six professions. For project memory, use Git, Python 3.10+ and a plugin-enabled Codex desktop environment.
+Unzip the package and open `skills/wisdom-tree/Wisdom-Tree.html` for ten interactive branches and six professions. For project memory, use Git, Python 3.10+ and a plugin-enabled desktop environment. Choose the commands for your host.
+
+**Codex**
 
 ```sh
 codex plugin marketplace add chenzhongyao328-hue/cevita-neuron-evolution-system
 codex plugin add cevita-tree@cevita-public
+```
+
+**[Claude Code setup and updates](CLAUDE-CODE.md#english)**
+
+```sh
+claude plugin marketplace add chenzhongyao328-hue/cevita-neuron-evolution-system
+claude plugin install cevita-tree@cevita-public
 ```
 
 In a new conversation try “Use Cevita to review my quote project. Which failed check should I revisit first?”
@@ -32,7 +41,7 @@ Storage is local and unencrypted. Keep sensitive data out. The tool does not upl
 
 ## Earlier full toolkit and technical reference
 
-The following sections describe the separate Core 0.3.25 toolkit, six skills, MCP service and original 0.5.0 tree. The 0.7.0 plugin runs independently.
+The following sections describe the separate Core 0.3.25 toolkit, six skills, MCP service and original 0.5.0 tree. The 0.7.1 plugin runs independently.
 
 ## Ten core functions
 

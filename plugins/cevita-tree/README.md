@@ -1,4 +1,4 @@
-# Cevita · 能力进化体 0.7.0
+# Cevita · 能力进化体 0.7.1
 
 [中文](#中文) / [English](#english)
 
@@ -11,6 +11,10 @@
 下载并解压后，双击 `skills/wisdom-tree/Wisdom-Tree.html`。无需账号或网络。选择销售、教师、设计师、开发者、项目经理或研究人员，点击树上的十个节点查看用法。这个页面是演示，生成自己的统计树需要运行下方的本地工具。
 
 ### 安装到桌面助手
+
+使用 Claude Code 时，请按 [Claude Code 安装指南](https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/blob/main/CLAUDE-CODE.md) 操作。两个助手使用同一数据目录和项目名时会共享该项目的记录。
+
+#### Codex
 
 需要支持本地插件的 Codex、Git 和 Python 3.10 或更高版本。在终端运行以下两行，再开启新会话。
 
@@ -55,7 +59,7 @@ codex plugin add cevita-tree@cevita-public
 
 Open `skills/wisdom-tree/Wisdom-Tree.html` in a browser for a free offline tour. Choose Sales, Teaching, Design, Development, Management or Research. Explore ten branches from project memory to verified corrections.
 
-To install, run the two Codex commands above with Git and Python 3.10+ available. Start a new conversation and ask “Use Cevita to review outstanding checks for my quote project.” A desktop host with local execution is required for persistent memory. No extra Python packages are needed.
+For Claude Code, follow the [Claude Code guide](https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/blob/main/CLAUDE-CODE.md#english). Both hosts can access the same project if they share its data directory. For Codex, run the two Codex commands above with Git and Python 3.10+ available. Start a new conversation and ask “Use Cevita to review outstanding checks for my quote project.” A desktop host with local execution is required for persistent memory. No extra Python packages are needed.
 
 For standalone use, open a terminal in the extracted plugin folder.
 

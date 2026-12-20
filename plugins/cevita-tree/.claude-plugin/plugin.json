@@ -1,0 +1,19 @@
+{
+  "name": "cevita-tree",
+  "version": "0.7.1",
+  "description": "Project memory, sourced notes and correction checks in a bilingual Wisdom Tree. 本地项目记忆、知识学习和纠错验证。",
+  "author": {
+    "name": "chenzhongyao328-hue",
+    "email": "chenzhongyao328-hue@users.noreply.github.com"
+  },
+  "homepage": "https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/blob/main/CLAUDE-CODE.md",
+  "repository": "https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system",
+  "license": "Apache-2.0",
+  "keywords": [
+    "project-memory",
+    "knowledge",
+    "productivity",
+    "verification",
+    "cevita"
+  ]
+}

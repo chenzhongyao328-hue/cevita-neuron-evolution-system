@@ -4,7 +4,7 @@
 
 **让助手记住上次的决定，在下一次动手前提醒你容易漏掉的事。**
 
-[免费下载智慧树插件 0.7.0](https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/raw/main/downloads/Cevita-Tree-0.7.0.zip) · [安装与使用](plugins/cevita-tree/README.md) · [隐私说明](plugins/cevita-tree/PRIVACY.md) · [校验值](downloads/Cevita-Tree-0.7.0.sha256)
+[免费下载智慧树插件 0.7.1](https://github.com/chenzhongyao328-hue/cevita-neuron-evolution-system/raw/main/downloads/Cevita-Tree-0.7.1.zip) · [安装与使用](plugins/cevita-tree/README.md) · [隐私说明](plugins/cevita-tree/PRIVACY.md) · [校验值](downloads/Cevita-Tree-0.7.1.sha256)
 
 发布者 **chenzhongyao328-hue** · chenzhongyao328-hue@users.noreply.github.com
 
@@ -19,11 +19,20 @@
 - **从纠正中进化**　开发者把缺陷变成回归检查，项目经理复查待办事项，研究人员追踪资料版本。实际复测后再记录是否通过。
 - **更新有边界**　项目规则随新纠正更新。软件版本可由用户通过插件源升级，模型权重不会改变。
 
-解压后双击 `skills/wisdom-tree/Wisdom-Tree.html` 即可浏览六种职业和十项能力。要在桌面助手中保存并调用本地记忆，请安装 Git、Python 3.10+ 和支持插件的 Codex，再运行下面两条命令。
+解压后双击 `skills/wisdom-tree/Wisdom-Tree.html` 即可浏览六种职业和十项能力。要在桌面助手中保存并调用本地记忆，请安装 Git、Python 3.10+ 和支持插件的 Codex 或 Claude Code。任选对应的两条命令即可。
+
+**Codex**
 
 ```sh
 codex plugin marketplace add chenzhongyao328-hue/cevita-neuron-evolution-system
 codex plugin add cevita-tree@cevita-public
+```
+
+**[Claude Code 安装与更新](CLAUDE-CODE.md)**
+
+```sh
+claude plugin marketplace add chenzhongyao328-hue/cevita-neuron-evolution-system
+claude plugin install cevita-tree@cevita-public
 ```
 
 新会话试用：“用 Cevita 帮我看一下报价项目里上次没通过的检查，建议今天先做什么。”
@@ -32,7 +41,7 @@ codex plugin add cevita-tree@cevita-public
 
 ## 早期完整工具包与技术参考
 
-以下内容介绍旧版 Core 0.3.25、六个技能、MCP 服务和 0.5.0 智慧树。它们单独提供，不需要安装这些工具即可使用上面的 0.7.0 插件。
+以下内容介绍旧版 Core 0.3.25、六个技能、MCP 服务和 0.5.0 智慧树。它们单独提供，不需要安装这些工具即可使用上面的 0.7.1 插件。
 
 ## 10 个核心功能
 
